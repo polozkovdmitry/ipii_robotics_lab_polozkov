@@ -1,0 +1,13 @@
+{
+  "name": "ROS 2 Humble + Gazebo Harmonic",
+  "build": { "dockerfile": "Dockerfile" },
+  "hostRequirements": { "cpus": 4 },
+  "runArgs": ["--shm-size=1g"],
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": { "password": "noPassword" }
+  },
+  "containerEnv": { "VNC_RESOLUTION": "1600x900x24" },
+  "forwardPorts": [6080],
+  "portsAttributes": { "6080": { "label": "Desktop" } },
+  "remoteUser": "vscode"
+}
