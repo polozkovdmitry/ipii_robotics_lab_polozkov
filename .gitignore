@@ -3,3 +3,7 @@ build
 install
 log
 sitl
+
+# Claude project notes (local only)
+CLAUDE.md
+.claude/
