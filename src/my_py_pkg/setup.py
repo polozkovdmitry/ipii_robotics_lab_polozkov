@@ -17,7 +17,6 @@ setup(
     maintainer_email='asmaslov4@gmail.com',
     description='TODO: Package description',
     license='TODO: License declaration',
-    tests_require=['pytest'],
     entry_points={
         'console_scripts': [
             'py_node = my_py_pkg.my_first_node:main',

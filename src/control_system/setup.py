@@ -17,7 +17,6 @@ setup(
     maintainer_email='asmaslov4@gmail.com',
     description='Robot Control System',
     license='MIT',
-    tests_require=['pytest'],
     entry_points={
         'console_scripts': [
             'camera_node = control_system.camera_node:main',
