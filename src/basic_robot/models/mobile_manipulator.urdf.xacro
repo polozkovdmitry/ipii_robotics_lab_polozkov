@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Wild Thumper rover + scaled Puma 560 arm, one robot description. -->
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="mobile_manipulator">
+
+  <xacro:include filename="$(find basic_robot)/models/wildthumper.urdf.xacro"/>
+  <xacro:include filename="$(find basic_robot)/models/puma_560_arm.urdf.xacro"/>
+
+  <!-- The arm base is rigidly fixed to the top plate of the rover.
+       0.0125 = half the plate thickness, so the pedestal stands on the plate surface. -->
+  <joint name="arm_mount_joint" type="fixed">
+    <parent link="top_chassis_link"/>
+    <child link="link1"/>
+    <origin xyz="0 0 0.0125" rpy="0 0 0"/>
+  </joint>
+
+</robot>
