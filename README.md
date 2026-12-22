@@ -6,6 +6,8 @@
 через `ros2_control` и `joint_trajectory_controller`. Это два независимых контура управления, они
 работают одновременно.
 
+Запись демонстрации (экран с управлением платформой и манипулятором одновременно): ССЫЛКА_НА_ВИДЕО
+
 ## Что получилось
 
 - Платформа и манипулятор описаны одним файлом `src/basic_robot/models/mobile_manipulator.urdf.xacro`.
@@ -74,7 +76,7 @@
 скрипты, переменные окружения могут накопиться, и однажды у меня из-за этого Gazebo просто зависал на
 загрузке мира. Перед новым запуском я останавливаю всё оставшееся от предыдущего:
 
-    pkill -9 -f "gz sim"; pkill -9 -f rviz2; pkill -9 -f ardurover; pkill -9 -f mavproxy; pkill -9 -f robot_state_publisher; pkill -9 -f parameter_bridge; pkill -9 -f "ros2 launch"
+    pkill -9 -f "gz sim"; pkill -9 -f rviz2; pkill -9 -f sim_vehicle; pkill -9 -f ardurover; pkill -9 -f mavproxy; pkill -9 -f robot_state_publisher; pkill -9 -f parameter_bridge; pkill -9 -f "ros2 launch"
 
 ### 1. Симуляция
 
